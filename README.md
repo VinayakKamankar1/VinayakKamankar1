@@ -72,7 +72,7 @@
 
 - 🥇 **First Rank** — Micromouse Competition (Maze Solving Robot), Techniche, IIT Guwahati , ASSAM
 - 🤖 **Participant** — Robotics Competition (Line Maze Solving Robot), Techfest, IIT Bombay
-- 🎓 **Vice President** — AIML Club, Innovation Cell
+- 🎓 **Vice President** — AIML Club, Innovation Cell , Sanjivani University 
 
 ---
 
