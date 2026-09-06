@@ -16,7 +16,7 @@
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-F97316?style=for-the-badge&logo=vercel&logoColor=white)](https://github.com/VinayakKamankar1)
+[![Portfolio](https://img.shields.io/badge/Portfolio-F97316?style=for-the-badge&logo=vercel&logoColor=white)](https://vinayakkamankar1.github.io/Portfolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/vinayak-kamankar)
 [![Email](https://img.shields.io/badge/Email-F59E0B?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kamankarvinayak1@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/VinayakKamankar1)
