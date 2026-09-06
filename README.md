@@ -1,8 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=VINAYAK%20KAMANKAR&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=AI%20%26%20Machine%20Learning%20Engineer&descAlignY=55&descSize=18" width="100%"/>
+# 👋 Hi, I'm Vinayak Kamankar
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=AI+%26+ML+Engineer+%7C+Deep+Learning+%2B+Computer+Vision;Full+Stack+Developer+%7C+React+%2B+Flask+%2B+Node.js;LLM+Alignment+%7C+SFT+%2B+RLHF+Practitioner;Building+Scalable+AI+Products+for+Real-World+Impact" alt="Typing SVG" />
+### AI & Machine Learning Engineer
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=800&height=50&lines=Deep+Learning+%2B+Computer+Vision;Full-Stack+Developer+%7C+React+%2B+Flask;LLM+Alignment+%7C+SFT+%2B+RLHF;Building+Scalable+AI+Products" alt="Typing SVG" />
 
 <br/>
 
@@ -56,21 +58,60 @@ engineer:
 
 <div align="center">
 
-**Languages**
-<br/>
-![Python](https://skillicons.dev/icons?i=python) ![JavaScript](https://skillicons.dev/icons?i=js) ![HTML5](https://skillicons.dev/icons?i=html) ![CSS3](https://skillicons.dev/icons?i=css) ![C](https://skillicons.dev/icons?i=c) ![SQL](https://skillicons.dev/icons?i=mysql)
+### Languages
 
-**Frontend**
-<br/>
-![React](https://skillicons.dev/icons?i=react) ![TailwindCSS](https://skillicons.dev/icons?i=tailwind) ![JavaScript](https://skillicons.dev/icons?i=js)
+<table>
+<tr>
+<td align="center" width="96"><img src="https://skillicons.dev/icons?i=python" width="48" height="48"/><br/><sub><b>Python</b></sub></td>
+<td align="center" width="96"><img src="https://skillicons.dev/icons?i=js" width="48" height="48"/><br/><sub><b>JavaScript</b></sub></td>
+<td align="center" width="96"><img src="https://skillicons.dev/icons?i=html" width="48" height="48"/><br/><sub><b>HTML5</b></sub></td>
+<td align="center" width="96"><img src="https://skillicons.dev/icons?i=css" width="48" height="48"/><br/><sub><b>CSS3</b></sub></td>
+<td align="center" width="96"><img src="https://skillicons.dev/icons?i=c" width="48" height="48"/><br/><sub><b>C</b></sub></td>
+<td align="center" width="96"><img src="https://skillicons.dev/icons?i=mysql" width="48" height="48"/><br/><sub><b>SQL</b></sub></td>
+</tr>
+</table>
 
-**Backend & Databases**
 <br/>
-![Node.js](https://skillicons.dev/icons?i=nodejs) ![Express](https://skillicons.dev/icons?i=express) ![Flask](https://skillicons.dev/icons?i=flask) ![Firebase](https://skillicons.dev/icons?i=firebase) ![MySQL](https://skillicons.dev/icons?i=mysql)
 
-**AI / ML & Tooling**
+### Frontend
+
+<table>
+<tr>
+<td align="center" width="96"><img src="https://skillicons.dev/icons?i=react" width="48" height="48"/><br/><sub><b>React</b></sub></td>
+<td align="center" width="96"><img src="https://skillicons.dev/icons?i=tailwind" width="48" height="48"/><br/><sub><b>Tailwind CSS</b></sub></td>
+<td align="center" width="96"><img src="https://skillicons.dev/icons?i=js" width="48" height="48"/><br/><sub><b>JavaScript</b></sub></td>
+</tr>
+</table>
+
 <br/>
-![TensorFlow](https://skillicons.dev/icons?i=tensorflow) ![PyTorch](https://skillicons.dev/icons?i=pytorch) ![OpenCV](https://skillicons.dev/icons?i=opencv) ![Git](https://skillicons.dev/icons?i=git) ![GitHub](https://skillicons.dev/icons?i=github) ![VSCode](https://skillicons.dev/icons?i=vscode) ![Postman](https://skillicons.dev/icons?i=postman)
+
+### Backend & Databases
+
+<table>
+<tr>
+<td align="center" width="96"><img src="https://skillicons.dev/icons?i=nodejs" width="48" height="48"/><br/><sub><b>Node.js</b></sub></td>
+<td align="center" width="96"><img src="https://skillicons.dev/icons?i=express" width="48" height="48"/><br/><sub><b>Express</b></sub></td>
+<td align="center" width="96"><img src="https://skillicons.dev/icons?i=flask" width="48" height="48"/><br/><sub><b>Flask</b></sub></td>
+<td align="center" width="96"><img src="https://skillicons.dev/icons?i=firebase" width="48" height="48"/><br/><sub><b>Firebase</b></sub></td>
+<td align="center" width="96"><img src="https://skillicons.dev/icons?i=mysql" width="48" height="48"/><br/><sub><b>MySQL</b></sub></td>
+</tr>
+</table>
+
+<br/>
+
+### AI / ML & Tooling
+
+<table>
+<tr>
+<td align="center" width="96"><img src="https://skillicons.dev/icons?i=tensorflow" width="48" height="48"/><br/><sub><b>TensorFlow</b></sub></td>
+<td align="center" width="96"><img src="https://skillicons.dev/icons?i=pytorch" width="48" height="48"/><br/><sub><b>PyTorch</b></sub></td>
+<td align="center" width="96"><img src="https://skillicons.dev/icons?i=opencv" width="48" height="48"/><br/><sub><b>OpenCV</b></sub></td>
+<td align="center" width="96"><img src="https://skillicons.dev/icons?i=git" width="48" height="48"/><br/><sub><b>Git</b></sub></td>
+<td align="center" width="96"><img src="https://skillicons.dev/icons?i=github" width="48" height="48"/><br/><sub><b>GitHub</b></sub></td>
+<td align="center" width="96"><img src="https://skillicons.dev/icons?i=vscode" width="48" height="48"/><br/><sub><b>VS Code</b></sub></td>
+<td align="center" width="96"><img src="https://skillicons.dev/icons?i=postman" width="48" height="48"/><br/><sub><b>Postman</b></sub></td>
+</tr>
+</table>
 
 </div>
 
@@ -322,6 +363,8 @@ current_focus:
 
 *"Engineering intelligence that scales — from model to production."*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%"/>
+![Purple Line](https://img.shields.io/badge/-6D28D9?style=flat-square&labelColor=6D28D9)
+
+**Thanks for visiting my profile — let's build something great together! 🚀**
 
 </div>
