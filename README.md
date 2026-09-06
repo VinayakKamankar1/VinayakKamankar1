@@ -171,29 +171,31 @@ Combines embedded sensor input with computer-vision-based automatic number plate
 
 ## 💼 Experience
 
-**LLM Intern · Ethara AI**, Gurugram, India
-`Feb 2026 – Apr 2026`
-
-Worked on model alignment pipelines spanning supervised fine-tuning and human-feedback ranking.
-
-- Optimized SFT datasets to improve model accuracy and response alignment
-- Conducted RLHF by ranking model outputs for helpfulness and safety
-- Benchmarked performance to reduce hallucinations via automated and manual testing
-
-`Supervised Fine-Tuning` `RLHF` `Model Evaluation` `Hallucination Benchmarking`
+> [!IMPORTANT]
+> ### 🧬 LLM Intern · Ethara AI
+> 📍 Gurugram, India &nbsp;|&nbsp; 🗓️ **Feb 2026 – Apr 2026**
+>
+> Worked on model alignment pipelines spanning supervised fine-tuning and human-feedback ranking.
+>
+> - 🔧 Optimized SFT datasets to improve model accuracy and response alignment
+> - ⚖️ Conducted RLHF by ranking model outputs for helpfulness and safety
+> - 📉 Benchmarked performance to reduce hallucinations via automated and manual testing
+>
+> ![Supervised Fine-Tuning](https://img.shields.io/badge/Supervised%20Fine--Tuning-6D28D9?style=flat-square&logoColor=white) ![RLHF](https://img.shields.io/badge/RLHF-7C3AED?style=flat-square&logoColor=white) ![Model Evaluation](https://img.shields.io/badge/Model%20Evaluation-8B5CF6?style=flat-square&logoColor=white) ![Hallucination Benchmarking](https://img.shields.io/badge/Hallucination%20Benchmarking-A78BFA?style=flat-square&logoColor=white)
 
 <br/>
 
-**Electrical Intern · Maceltron Machines Pvt. Ltd.**, Nashik, India
-`Jan 2024 – Apr 2024`
-
-Supported industrial automation engineering across control-panel design and PLC systems.
-
-- Assisted in designing and wiring control panels
-- Tested and debugged PLC-based automation systems
-- Handled documentation and setup for industrial machines
-
-`PLC Automation` `Control Panel Design` `Industrial Systems` `Technical Documentation`
+> [!TIP]
+> ### ⚡ Electrical Intern · Maceltron Machines Pvt. Ltd.
+> 📍 Nashik, India &nbsp;|&nbsp; 🗓️ **Jan 2024 – Apr 2024**
+>
+> Supported industrial automation engineering across control-panel design and PLC systems.
+>
+> - 🔌 Assisted in designing and wiring control panels
+> - 🛠️ Tested and debugged PLC-based automation systems
+> - 📋 Handled documentation and setup for industrial machines
+>
+> ![PLC Automation](https://img.shields.io/badge/PLC%20Automation-0D9488?style=flat-square&logoColor=white) ![Control Panel Design](https://img.shields.io/badge/Control%20Panel%20Design-0F766E?style=flat-square&logoColor=white) ![Industrial Systems](https://img.shields.io/badge/Industrial%20Systems-115E59?style=flat-square&logoColor=white) ![Technical Documentation](https://img.shields.io/badge/Technical%20Documentation-134E4A?style=flat-square&logoColor=white)
 
 ---
 
@@ -242,7 +244,7 @@ Supported industrial automation engineering across control-panel design and PLC 
 <div align="center">
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=VinayakKamankar1&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=8B5CF6&text_color=C9D1D9"/>
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=VinayakKamankar1&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=A78BFA&currStreakLabel=A78BFA"/>
+<img height="165" src="https://streak-stats.demolab.com/?user=VinayakKamankar1&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=A78BFA&currStreakLabel=A78BFA"/>
 
 <br/>
 
