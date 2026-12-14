@@ -100,7 +100,7 @@ engineer:
 
 <br/>
 
-### AI / ML & Tooling
+### AIML & Tooling
 
 <table>
 <tr>
