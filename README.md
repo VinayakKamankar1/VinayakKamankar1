@@ -55,7 +55,7 @@ engineer:
 
 ---
 
-## ⚙️ Tech Stack
+## ⚙️ Tech Stack 
 
 <div align="center">
 
@@ -74,7 +74,7 @@ engineer:
 
 <br/>
 
-### Frontend
+### Frontend 
 
 <table>
 <tr>
@@ -86,7 +86,7 @@ engineer:
 
 <br/>
 
-### Backend & Databases
+### Backend & Databases 
 
 <table>
 <tr>
