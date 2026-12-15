@@ -317,7 +317,7 @@ current_focus:
 
 ---
 
-## 📬 Connect With Me
+## 📬 Connect With Me 
 
 <div align="center">
 
@@ -332,10 +332,10 @@ current_focus:
 
 <div align="center">
 
-*"Engineering intelligence that scales — from model to production."*
+*"Engineering intelligence that scales - from model to production."*
 
 ![Purple Line](https://img.shields.io/badge/-6D28D9?style=flat-square&labelColor=6D28D9)
 
-**Thanks for visiting my profile — let's build something great together !!!🚀**
+**Thanks for visiting my profile — let's build something great together !!!!🚀**
 
 </div>
