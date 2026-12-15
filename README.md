@@ -36,7 +36,7 @@
 engineer:
   name: "Vinayak Kamankar"
   role: "AI & Machine Learning Engineer | Full-Stack Developer"
-  based_in: "Kopargaon, Maharashtra, India"
+  based_in: " Nashik, Maharashtra, India"
   focus:
     - Deep Learning & Computer Vision Systems
     - Large Language Model Evaluation & Alignment (SFT / RLHF)
