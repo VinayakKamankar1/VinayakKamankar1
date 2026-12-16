@@ -30,7 +30,7 @@
 
 ---
 
-## 🧠 About Meee
+## 🧠 About Me
 
 ```yaml
 engineer:
@@ -124,7 +124,7 @@ engineer:
 |---|---|---|
 | Deep Learning | ⭐⭐⭐⭐☆ | CNN, LSTM, hybrid architectures for signal & image classification |
 | Computer Vision | ⭐⭐⭐⭐☆ | ANPR, object detection pipelines, OpenCV-based real-time processing |
-| LLM Evaluation & Alignment | ⭐⭐⭐⭐☆ | Supervised Fine-Tuning (SFT), RLHF ranking, hallucination benchmarking |
+| LLM Evaluation & Alignment | ⭐⭐⭐⭐☆ | Supervised Fine-Tuning (SFT), RLHF rankin |
 | Classical ML | ⭐⭐⭐⭐☆ | Random Forest, Scikit-learn pipelines for structured decision systems |
 | Model Deployment | ⭐⭐⭐☆☆ | Flask-based inference dashboards, real-time visualization |
 | IoT & Embedded AI | ⭐⭐⭐☆☆ | NodeMCU, sensor fusion, adaptive control systems |
